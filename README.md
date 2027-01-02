@@ -1,3 +1,6 @@
+> **Stage 1 of Academy.** The online learning API, October 2025: NestJS, TypeORM and PostgreSQL with auth, categories, courses, lessons, enrolments, progress and reviews.
+> The finished app is [72tommy72/academy-platform](https://github.com/72tommy72/academy-platform): this API carried forward, with the React client, the instructor studio, the admin console and 24 more modules (certificates, subscriptions, payouts, quizzes, live sessions).
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
